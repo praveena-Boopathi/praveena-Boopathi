@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="240" viewBox="0 0 640 240" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B1E"/>
+      <stop offset="55%" stop-color="#0F1736"/>
+      <stop offset="100%" stop-color="#1E1142"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="640" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="titleG" x1="0" y1="0" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C084FC"/>
+      <stop offset="55%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <radialGradient id="gGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#070B1E" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#020617" flood-opacity="0.7"/>
+    </filter>
+    <clipPath id="clip"><rect width="640" height="240" rx="16"/></clipPath>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    </style>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="640" height="240" fill="url(#bg)"/>
+    <circle cx="480" cy="115" r="195" fill="url(#gGlow)"/>
+
+    <!-- Left Text Identity -->
+    <g transform="translate(28, 36)">
+      <rect width="142" height="24" rx="12" fill="#8B5CF6" fill-opacity="0.18" stroke="#A78BFA" stroke-opacity="0.5"/>
+      <text x="71" y="16" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#DDD6FE" letter-spacing="0.8">LIVE · GH PAGES</text>
+
+      <text x="0" y="64" class="sans" font-size="30" font-weight="800" fill="url(#titleG)">Portfolio</text>
+      <text x="0" y="92" class="sans" font-size="22" font-weight="700" fill="#E2E8F0">Personal Website</text>
+      <text x="0" y="118" class="sans" font-size="11.5" fill="#94A3B8">Responsive &amp; animated showcase</text>
+      <text x="0" y="134" class="sans" font-size="11.5" fill="#94A3B8">for skills, projects &amp; certifications.</text>
+
+      <g transform="translate(0, 152)" class="mono" font-size="9">
+        <rect x="0" y="0" width="66" height="22" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.5"/>
+        <text x="33" y="14" text-anchor="middle" fill="#7DD3FC">HTML5</text>
+        <rect x="74" y="0" width="60" height="22" rx="6" fill="#0F172A" stroke="#60A5FA" stroke-opacity="0.5"/>
+        <text x="104" y="14" text-anchor="middle" fill="#BFDBFE">CSS3</text>
+        <rect x="142" y="0" width="90" height="22" rx="6" fill="#0F172A" stroke="#FBBF24" stroke-opacity="0.5"/>
+        <text x="187" y="14" text-anchor="middle" fill="#FDE68A">JavaScript</text>
+      </g>
+    </g>
+
+    <!-- Right Responsive Desktop + Mobile 3D Mockup -->
+    <g transform="translate(328, 30)" filter="url(#sh)">
+      <!-- Desktop Browser Frame -->
+      <rect x="0" y="0" width="246" height="162" rx="12" fill="#0B132B" stroke="url(#border)" stroke-width="1.3"/>
+      <rect x="0" y="0" width="246" height="24" rx="12" fill="#0F172A"/>
+      <rect x="0" y="12" width="246" height="12" fill="#0F172A"/>
+      <circle cx="14" cy="12" r="3.5" fill="#F43F5E"/>
+      <circle cx="26" cy="12" r="3.5" fill="#FBBF24"/>
+      <circle cx="38" cy="12" r="3.5" fill="#22C55E"/>
+      <rect x="52" y="6" width="150" height="12" rx="6" fill="#1E293B"/>
+      <text x="127" y="14.5" text-anchor="middle" class="mono" font-size="6.8" fill="#94A3B8">Praveena-portfolio</text>
+
+      <!-- Abstract Hero Layout inside Browser -->
+      <rect x="16" y="38" width="98" height="10" rx="4" fill="url(#titleG)"/>
+      <rect x="16" y="54" width="144" height="6" rx="3" fill="#CBD5E1" opacity="0.55"/>
+      <rect x="16" y="65" width="120" height="6" rx="3" fill="#94A3B8" opacity="0.38"/>
+      <rect x="16" y="80" width="54" height="16" rx="8" fill="#38BDF8" opacity="0.85"/>
+      <rect x="78" y="80" width="54" height="16" rx="8" fill="#1E293B" stroke="#8B5CF6"/>
+
+      <!-- Profile Avatar Orb -->
+      <circle cx="198" cy="64" r="24" fill="#1E1B4B" stroke="url(#titleG)" stroke-width="2"/>
+      <text x="198" y="70" text-anchor="middle" class="sans" font-size="14" font-weight="800" fill="#E0F2FE">PB</text>
+
+      <!-- Bottom Mini Grid Cards -->
+      <rect x="16" y="108" width="66" height="40" rx="7" fill="#132245" stroke="#38BDF8" stroke-opacity="0.3"/>
+      <rect x="90" y="108" width="66" height="40" rx="7" fill="#1D1745" stroke="#8B5CF6" stroke-opacity="0.3"/>
+      <rect x="164" y="108" width="66" height="40" rx="7" fill="#0F2A3F" stroke="#22D3EE" stroke-opacity="0.3"/>
+      <rect x="24" y="120" width="38" height="5" rx="2.5" fill="#38BDF8" opacity="0.7"/>
+      <rect x="24" y="130" width="48" height="4" rx="2" fill="#94A3B8" opacity="0.4"/>
+      <rect x="98" y="120" width="38" height="5" rx="2.5" fill="#A855F7" opacity="0.7"/>
+      <rect x="98" y="130" width="48" height="4" rx="2" fill="#94A3B8" opacity="0.4"/>
+      <rect x="172" y="120" width="38" height="5" rx="2.5" fill="#22D3EE" opacity="0.7"/>
+      <rect x="172" y="130" width="48" height="4" rx="2" fill="#94A3B8" opacity="0.4"/>
+
+      <!-- Floating Mobile Preview Frame -->
+      <g transform="translate(218, 66)">
+        <rect x="0" y="0" width="68" height="118" rx="12" fill="#060B18" stroke="#38BDF8" stroke-width="1.4"/>
+        <rect x="22" y="6" width="24" height="3.5" rx="2" fill="#334155"/>
+        <circle cx="34" cy="28" r="11" fill="#1E1B4B" stroke="#A855F7" stroke-width="1.4"/>
+        <text x="34" y="32" text-anchor="middle" class="sans" font-size="8" font-weight="700" fill="#E0F2FE">PB</text>
+        <rect x="12" y="46" width="44" height="5" rx="2.5" fill="url(#titleG)"/>
+        <rect x="16" y="56" width="36" height="4" rx="2" fill="#94A3B8" opacity="0.5"/>
+        <rect x="10" y="70" width="48" height="16" rx="4" fill="#132245" stroke="#38BDF8" stroke-opacity="0.35"/>
+        <rect x="10" y="92" width="48" height="16" rx="4" fill="#1D1745" stroke="#8B5CF6" stroke-opacity="0.35"/>
+      </g>
+    </g>
+  </g>
+  <rect x="0.75" y="0.75" width="638.5" height="238.5" rx="15.25" fill="none" stroke="url(#border)" stroke-width="1.5"/>
+</svg>

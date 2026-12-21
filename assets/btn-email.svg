@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="44" viewBox="0 0 144 44" fill="none">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="144" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E1038"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="b" x1="0" y1="0" x2="144" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.75"/>
+    </linearGradient>
+    <style>.t { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; }</style>
+  </defs>
+  <rect x="0.75" y="0.75" width="142.5" height="42.5" rx="21.25" fill="url(#g)" stroke="url(#b)" stroke-width="1.5"/>
+  <g transform="translate(22, 13)" fill="none" stroke="#C4B5FD" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1" y="1" width="20" height="16" rx="3"/>
+    <path d="M1.5 3 L11 10.2 L20.5 3"/>
+  </g>
+  <text x="58" y="27" class="t" font-size="14" font-weight="700" fill="#EDE9FE" letter-spacing="0.3">Email</text>
+</svg>

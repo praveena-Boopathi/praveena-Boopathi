@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="310" viewBox="0 0 460 310" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="460" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#091228"/>
+      <stop offset="100%" stop-color="#11163A"/>
+    </linearGradient>
+    <linearGradient id="stroke" x1="0" y1="0" x2="460" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="topFace" x1="0" y1="0" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <linearGradient id="leftFace" x1="0" y1="0" x2="0" y2="100%">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="rightFace" x1="0" y1="0" x2="0" y2="100%">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#091228" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .bob1 { animation: bob 4.5s ease-in-out infinite; }
+      .bob2 { animation: bob 5.5s ease-in-out infinite 0.9s; }
+      @keyframes bob {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-6px); }
+      }
+    </style>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="458.5" height="308.5" rx="18" fill="url(#bg)" stroke="url(#stroke)" stroke-width="1.5"/>
+  <circle cx="230" cy="145" r="145" fill="url(#aura)"/>
+
+  <!-- Terminal Header -->
+  <rect x="1" y="1" width="458" height="36" rx="18" fill="#0F172A" opacity="0.85"/>
+  <rect x="1" y="18" width="458" height="19" fill="#0F172A" opacity="0.85"/>
+  <line x1="1" y1="37" x2="459" y2="37" stroke="#38BDF8" stroke-opacity="0.22"/>
+  <circle cx="22" cy="19" r="5" fill="#F43F5E"/>
+  <circle cx="38" cy="19" r="5" fill="#FBBF24"/>
+  <circle cx="54" cy="19" r="5" fill="#22C55E"/>
+  <text x="74" y="23" class="mono" font-size="11.5" fill="#94A3B8">praveena@gct-salem:~ /profile.json</text>
+
+  <!-- Isometric Stacked 3D Architecture Layers (Right side decorative) -->
+  <g transform="translate(314, 72)">
+    <!-- Bottom DB Layer -->
+    <g opacity="0.9">
+      <polygon points="58,92 108,116 58,140 8,116" fill="#1E1B4B" stroke="#8B5CF6" stroke-width="1.2"/>
+      <polygon points="8,116 58,140 58,154 8,130" fill="#172554" stroke="#6366F1" stroke-width="0.9"/>
+      <polygon points="108,116 58,140 58,154 108,130" fill="#312E81" stroke="#8B5CF6" stroke-width="0.9"/>
+      <text x="58" y="120" text-anchor="middle" class="mono" font-size="9" fill="#DDD6FE" font-weight="700">DATA</text>
+    </g>
+    <!-- Middle Backend Layer -->
+    <g class="bob2">
+      <polygon points="58,52 108,76 58,100 8,76" fill="#0F2942" stroke="#38BDF8" stroke-width="1.2"/>
+      <polygon points="8,76 58,100 58,112 8,88" fill="url(#leftFace)" stroke="#38BDF8" stroke-width="0.8"/>
+      <polygon points="108,76 58,100 58,112 108,88" fill="url(#rightFace)" stroke="#A78BFA" stroke-width="0.8"/>
+      <text x="58" y="80" text-anchor="middle" class="mono" font-size="9" fill="#BAE6FD" font-weight="700">API</text>
+    </g>
+    <!-- Top UI Layer -->
+    <g class="bob1" filter="url(#glow)">
+      <polygon points="58,12 108,36 58,60 8,36" fill="url(#topFace)" fill-opacity="0.88" stroke="#A5F3FC" stroke-width="1.2"/>
+      <polygon points="8,36 58,60 58,70 8,46" fill="#1D4ED8" stroke="#60A5FA" stroke-width="0.8"/>
+      <polygon points="108,36 58,60 58,70 108,46" fill="#6D28D9" stroke="#C4B5FD" stroke-width="0.8"/>
+      <text x="58" y="40" text-anchor="middle" class="mono" font-size="9" fill="#FFFFFF" font-weight="700">UI</text>
+    </g>
+    <text x="58" y="182" text-anchor="middle" class="mono" font-size="9.5" fill="#7DD3FC" letter-spacing="1.2">3-TIER STACK</text>
+  </g>
+
+  <!-- JSON Profile Block (Left) -->
+  <g class="mono" font-size="11.5" transform="translate(22, 66)">
+    <text x="0" y="0" fill="#38BDF8">{</text>
+    <text x="14" y="23" fill="#C4B5FD">"name"<tspan fill="#94A3B8">:</tspan> <tspan fill="#6EE7B7">"PRAVEENA B"</tspan><tspan fill="#94A3B8">,</tspan></text>
+    <text x="14" y="46" fill="#C4B5FD">"role"<tspan fill="#94A3B8">:</tspan> <tspan fill="#6EE7B7">"Java Full Stack Dev"</tspan><tspan fill="#94A3B8">,</tspan></text>
+    <text x="14" y="69" fill="#C4B5FD">"degree"<tspan fill="#94A3B8">:</tspan> <tspan fill="#6EE7B7">"B.E. CSE (2023–27)"</tspan><tspan fill="#94A3B8">,</tspan></text>
+    <text x="14" y="92" fill="#C4B5FD">"cgpa"<tspan fill="#94A3B8">:</tspan> <tspan fill="#FDE68A">8.5</tspan><tspan fill="#94A3B8">,</tspan></text>
+    <text x="14" y="115" fill="#C4B5FD">"location"<tspan fill="#94A3B8">:</tspan> <tspan fill="#6EE7B7">"Salem, TN, India"</tspan><tspan fill="#94A3B8">,</tspan></text>
+    <text x="14" y="138" fill="#C4B5FD">"focus"<tspan fill="#94A3B8">:</tspan> <tspan fill="#E2E8F0">[</tspan></text>
+    <text x="28" y="159" fill="#67E8F9">"Spring Boot"<tspan fill="#94A3B8">,</tspan></text>
+    <text x="28" y="179" fill="#67E8F9">"React.js"<tspan fill="#94A3B8">,</tspan> <tspan fill="#67E8F9">"MySQL"</tspan></text>
+    <text x="14" y="199" fill="#E2E8F0">]</text>
+    <text x="0" y="218" fill="#38BDF8">}</text>
+  </g>
+
+  <!-- Subtle Bottom Status Line -->
+  <rect x="20" y="286" width="8" height="8" rx="4" fill="#22C55E"/>
+  <text x="36" y="294" class="mono" font-size="10.5" fill="#94A3B8">status: <tspan fill="#4ADE80">continuously learning &amp; building</tspan></text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="44" viewBox="0 0 160 44" fill="none">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="160" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1B3A"/>
+      <stop offset="100%" stop-color="#0A2E5C"/>
+    </linearGradient>
+    <linearGradient id="b" x1="0" y1="0" x2="160" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0.85"/>
+    </linearGradient>
+    <style>.t { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; }</style>
+  </defs>
+  <rect x="0.75" y="0.75" width="158.5" height="42.5" rx="21.25" fill="url(#g)" stroke="url(#b)" stroke-width="1.5"/>
+  <g transform="translate(22, 11)">
+    <rect width="22" height="22" rx="4" fill="#38BDF8"/>
+    <path fill="#061024" d="M6.8 8.7h2.7v8.7H6.8V8.7Zm1.35-4.3a1.57 1.57 0 1 1 0 3.14 1.57 1.57 0 0 1 0-3.14Zm3.85 4.3h2.6v1.2h.04c.36-.69 1.25-1.42 2.57-1.42 2.75 0 3.26 1.81 3.26 4.16v4.76H17.8v-4.22c0-1.01-.02-2.3-1.4-2.3-1.4 0-1.62 1.1-1.62 2.23v4.29h-2.78V8.7Z"/>
+  </g>
+  <text x="58" y="27" class="t" font-size="14" font-weight="700" fill="#E0F2FE" letter-spacing="0.3">LinkedIn</text>
+</svg>

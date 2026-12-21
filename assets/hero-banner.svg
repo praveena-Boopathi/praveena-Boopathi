@@ -1,0 +1,352 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" fill="none">
+  <defs>
+    <!-- Deep Navy Canvas Gradient -->
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050A18"/>
+      <stop offset="48%" stop-color="#09132B"/>
+      <stop offset="100%" stop-color="#110E2E"/>
+    </linearGradient>
+
+    <!-- Ambient Radial Orbs -->
+    <radialGradient id="orbBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.38"/>
+      <stop offset="55%" stop-color="#0EA5E9" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#050A18" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbPurple" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#6366F1" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#050A18" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Accent Gradients -->
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="42%" stop-color="#7DD3FC"/>
+      <stop offset="78%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+    <linearGradient id="borderGlow" x1="0" y1="0" x2="1200" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="glassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#0F172A" stop-opacity="0.80"/>
+      <stop offset="100%" stop-color="#1E1B4B" stop-opacity="0.68"/>
+    </linearGradient>
+    <linearGradient id="glassStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.68"/>
+      <stop offset="55%" stop-color="#818CF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.58"/>
+    </linearGradient>
+    <linearGradient id="pillGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="gridFade" x1="0" y1="240" x2="0" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.32"/>
+    </linearGradient>
+    <linearGradient id="cubeTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#67E8F9" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="cubeLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#1E3A8A" stop-opacity="0.88"/>
+    </linearGradient>
+    <linearGradient id="cubeRight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#4C1D95" stop-opacity="0.88"/>
+    </linearGradient>
+    <linearGradient id="scanLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B132B"/>
+      <stop offset="100%" stop-color="#131B3A"/>
+    </linearGradient>
+
+    <!-- Soft Glow Filters -->
+    <filter id="glowSoft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="glowText" x="-10%" y="-20%" width="120%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur" opacity="0.5"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="cardShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#020617" flood-opacity="0.72"/>
+    </filter>
+
+    <clipPath id="outerClip">
+      <rect x="0" y="0" width="1200" height="440" rx="22"/>
+    </clipPath>
+
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+
+      .floatSlow { animation: floatY 6.5s ease-in-out infinite; }
+      .floatMed  { animation: floatY2 4.8s ease-in-out infinite; }
+      .floatChip1 { animation: floatChip 4.2s ease-in-out infinite; }
+      .floatChip2 { animation: floatChip 5.0s ease-in-out infinite 0.7s; }
+      .floatChip3 { animation: floatChip 4.6s ease-in-out infinite 1.4s; }
+      .floatChip4 { animation: floatChip 5.4s ease-in-out infinite 0.4s; }
+      .pulseOrb { animation: pulse 6s ease-in-out infinite; }
+      .pulseDot { animation: dotPulse 2.2s ease-in-out infinite; }
+      .twinkle1 { animation: twinkle 3.6s ease-in-out infinite; }
+      .twinkle2 { animation: twinkle 4.4s ease-in-out infinite 1.2s; }
+      .sweep { animation: sweepX 7s linear infinite; }
+
+      @keyframes floatY {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-9px); }
+      }
+      @keyframes floatY2 {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(7px); }
+      }
+      @keyframes floatChip {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-6px); }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.72; }
+        50% { opacity: 1; }
+      }
+      @keyframes dotPulse {
+        0%, 100% { opacity: 1; r: 4.5; }
+        50% { opacity: 0.5; r: 6; }
+      }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.25; }
+        50% { opacity: 0.95; }
+      }
+      @keyframes sweepX {
+        0% { transform: translateX(-320px); opacity: 0; }
+        15% { opacity: 1; }
+        85% { opacity: 1; }
+        100% { transform: translateX(1240px); opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#outerClip)">
+    <!-- Base Background -->
+    <rect width="1200" height="440" fill="url(#bgGrad)"/>
+
+    <!-- Ambient Glow Orbs -->
+    <circle class="pulseOrb" cx="240" cy="120" r="310" fill="url(#orbBlue)"/>
+    <circle class="pulseOrb" cx="960" cy="180" r="340" fill="url(#orbPurple)"/>
+    <circle cx="760" cy="370" r="240" fill="url(#orbCyan)"/>
+
+    <!-- Subtle Starfield -->
+    <g fill="#E0F2FE">
+      <circle class="twinkle1" cx="92" cy="54" r="1.4"/>
+      <circle class="twinkle2" cx="215" cy="38" r="1.1"/>
+      <circle class="twinkle1" cx="448" cy="68" r="1.5"/>
+      <circle class="twinkle2" cx="590" cy="42" r="1.2"/>
+      <circle class="twinkle1" cx="690" cy="86" r="1.4"/>
+      <circle class="twinkle2" cx="852" cy="48" r="1.2"/>
+      <circle class="twinkle1" cx="1098" cy="66" r="1.5"/>
+      <circle class="twinkle2" cx="1148" cy="168" r="1.1"/>
+      <circle class="twinkle1" cx="530" cy="196" r="1.2"/>
+      <circle class="twinkle2" cx="1040" cy="332" r="1.4"/>
+      <circle class="twinkle1" cx="62" cy="276" r="1.2"/>
+    </g>
+
+    <!-- 3D Perspective Cyber Grid Floor -->
+    <g stroke="url(#gridFade)" stroke-width="1">
+      <!-- Horizontal perspective lines -->
+      <line x1="0" y1="295" x2="1200" y2="295" stroke-opacity="0.22"/>
+      <line x1="0" y1="322" x2="1200" y2="322" stroke-opacity="0.32"/>
+      <line x1="0" y1="354" x2="1200" y2="354" stroke-opacity="0.45"/>
+      <line x1="0" y1="392" x2="1200" y2="392" stroke-opacity="0.60"/>
+      <line x1="0" y1="436" x2="1200" y2="436" stroke-opacity="0.72"/>
+      <!-- Vanishing perspective rays -->
+      <line x1="600" y1="245" x2="-120" y2="440"/>
+      <line x1="600" y1="245" x2="80" y2="440"/>
+      <line x1="600" y1="245" x2="260" y2="440"/>
+      <line x1="600" y1="245" x2="435" y2="440"/>
+      <line x1="600" y1="245" x2="600" y2="440"/>
+      <line x1="600" y1="245" x2="765" y2="440"/>
+      <line x1="600" y1="245" x2="940" y2="440"/>
+      <line x1="600" y1="245" x2="1120" y2="440"/>
+      <line x1="600" y1="245" x2="1320" y2="440"/>
+    </g>
+
+    <!-- Animated Light Sweep Across Top Edge -->
+    <rect class="sweep" x="0" y="0" width="280" height="2.5" fill="url(#scanLine)"/>
+
+    <!-- LEFT SECTION: Identity & Tagline -->
+    <g transform="translate(64, 58)">
+      <!-- Top Glass Status Pill -->
+      <rect x="0" y="0" width="328" height="32" rx="16" fill="url(#pillGrad)" stroke="url(#glassStroke)" stroke-width="1"/>
+      <circle class="pulseDot" cx="20" cy="16" r="4.5" fill="#22D3EE" filter="url(#glowSoft)"/>
+      <text x="34" y="20.5" class="mono" font-size="11.5" font-weight="600" fill="#BAE6FD" letter-spacing="0.8">SALEM, TAMIL NADU · B.E. CSE '27</text>
+
+      <!-- Greeting -->
+      <text x="2" y="74" class="mono" font-size="15" font-weight="500" fill="#7DD3FC" letter-spacing="2.2">&lt;HELLO WORLD /&gt;  I'M</text>
+
+      <!-- Name with 3D Layered Depth Shadow -->
+      <text x="4" y="144" class="sans" font-size="68" font-weight="800" fill="#0F172A" opacity="0.65" letter-spacing="1.5">PRAVEENA B</text>
+      <text x="0" y="140" class="sans" font-size="68" font-weight="800" fill="url(#nameGrad)" filter="url(#glowText)" letter-spacing="1.5">PRAVEENA B</text>
+
+      <!-- Professional Title -->
+      <text x="2" y="182" class="sans" font-size="25" font-weight="600" fill="#E2E8F0" letter-spacing="0.5">
+        Java Full Stack Developer
+      </text>
+      <!-- Accent Underline -->
+      <rect x="2" y="196" width="120" height="3.5" rx="2" fill="url(#nameGrad)"/>
+      <rect x="130" y="196" width="22" height="3.5" rx="2" fill="#8B5CF6" opacity="0.7"/>
+      <rect x="158" y="196" width="8" height="3.5" rx="2" fill="#22D3EE" opacity="0.5"/>
+
+      <!-- Headline -->
+      <text x="2" y="226" class="sans" font-size="15.5" fill="#CBD5E1">
+        Building scalable applications with
+        <tspan fill="#38BDF8" font-weight="600">Java</tspan>,
+        <tspan fill="#A78BFA" font-weight="600">Spring Boot</tspan>
+      </text>
+      <text x="2" y="247" class="sans" font-size="15.5" fill="#CBD5E1">
+        and modern full-stack web technologies.
+      </text>
+
+      <!-- Glass KPI Metric Chips -->
+      <g transform="translate(0, 266)">
+        <!-- Chip 1 -->
+        <rect x="0" y="0" width="152" height="58" rx="12" fill="url(#glassGrad)" stroke="url(#glassStroke)" stroke-width="1"/>
+        <text x="16" y="24" class="mono" font-size="10" fill="#94A3B8" letter-spacing="1">ACADEMIC CGPA</text>
+        <text x="16" y="45" class="sans" font-size="20" font-weight="700" fill="#38BDF8">8.5 <tspan font-size="13" fill="#64748B">/ 10</tspan></text>
+
+        <!-- Chip 2 -->
+        <rect x="168" y="0" width="158" height="58" rx="12" fill="url(#glassGrad)" stroke="url(#glassStroke)" stroke-width="1"/>
+        <text x="184" y="24" class="mono" font-size="10" fill="#94A3B8" letter-spacing="1">GRADUATION</text>
+        <text x="184" y="45" class="sans" font-size="20" font-weight="700" fill="#C4B5FD">2027 <tspan font-size="12" fill="#64748B">Expected</tspan></text>
+
+        <!-- Chip 3 -->
+        <rect x="342" y="0" width="186" height="58" rx="12" fill="url(#glassGrad)" stroke="url(#glassStroke)" stroke-width="1"/>
+        <text x="358" y="24" class="mono" font-size="10" fill="#94A3B8" letter-spacing="1">SPECIALIZATION</text>
+        <text x="358" y="45" class="sans" font-size="18" font-weight="700" fill="#67E8F9">Full Stack Java</text>
+      </g>
+    </g>
+
+    <!-- RIGHT SECTION: 3D Isometric Developer Stage -->
+    <g transform="translate(650, 44)">
+      <!-- Isometric Glowing Base Pedestal (Layered 3D Rings) -->
+      <ellipse cx="255" cy="306" rx="195" ry="52" fill="#0EA5E9" opacity="0.10"/>
+      <ellipse cx="255" cy="306" rx="168" ry="42" fill="none" stroke="#38BDF8" stroke-opacity="0.30" stroke-width="1.2" stroke-dasharray="6 6"/>
+      <ellipse cx="255" cy="306" rx="132" ry="30" fill="none" stroke="#8B5CF6" stroke-opacity="0.36" stroke-width="1.5"/>
+      <polygon points="255,256 385,302 255,348 125,302" fill="#0F172A" fill-opacity="0.7" stroke="url(#glassStroke)" stroke-width="1.2"/>
+      <polygon points="255,264 366,302 255,340 144,302" fill="#1E3A8A" fill-opacity="0.18"/>
+
+      <!-- Floating Glass IDE Window (Main Focal 3D Card) -->
+      <g class="floatSlow" filter="url(#cardShadow)">
+        <!-- 3D Extruded Back Layer -->
+        <rect x="116" y="76" width="318" height="206" rx="16" fill="#0F172A" fill-opacity="0.55" stroke="#8B5CF6" stroke-opacity="0.35" stroke-width="1"/>
+        <!-- Main Glass Window -->
+        <rect x="102" y="62" width="318" height="206" rx="16" fill="url(#screenGrad)" stroke="url(#glassStroke)" stroke-width="1.5"/>
+        <!-- Top Window Bar -->
+        <path d="M102 78 C102 69.16 109.16 62 118 62 L404 62 C412.84 62 420 69.16 420 78 L420 94 L102 94 Z" fill="#0F172A" fill-opacity="0.9"/>
+        <line x1="102" y1="94" x2="420" y2="94" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1"/>
+        <circle cx="122" cy="78" r="5" fill="#F43F5E" opacity="0.85"/>
+        <circle cx="139" cy="78" r="5" fill="#FBBF24" opacity="0.85"/>
+        <circle cx="156" cy="78" r="5" fill="#22C55E" opacity="0.85"/>
+        <text x="176" y="82" class="mono" font-size="11" fill="#94A3B8">DeveloperController.java</text>
+
+        <!-- Code Content -->
+        <g class="mono" font-size="11.5">
+          <text x="120" y="118" fill="#C084FC">@RestController</text>
+          <text x="120" y="136" fill="#C084FC">@RequestMapping<tspan fill="#E2E8F0">(</tspan><tspan fill="#6EE7B7">"/api/dev"</tspan><tspan fill="#E2E8F0">)</tspan></text>
+          <text x="120" y="156" fill="#38BDF8">public class <tspan fill="#FDE68A">Praveena</tspan> <tspan fill="#E2E8F0">{</tspan></text>
+          <text x="136" y="176" fill="#94A3B8">String <tspan fill="#E2E8F0">role =</tspan> <tspan fill="#6EE7B7">"Java Full Stack"</tspan><tspan fill="#E2E8F0">;</tspan></text>
+          <text x="136" y="196" fill="#94A3B8">String[] <tspan fill="#E2E8F0">stack = {</tspan></text>
+          <text x="152" y="214" fill="#67E8F9">"Java"<tspan fill="#E2E8F0">,</tspan> <tspan fill="#C4B5FD">"Spring Boot"</tspan><tspan fill="#E2E8F0">,</tspan> <tspan fill="#67E8F9">"React"</tspan></text>
+          <text x="136" y="232" fill="#E2E8F0">};</text>
+          <text x="136" y="250" fill="#38BDF8">return <tspan fill="#6EE7B7">"Always Building..."</tspan><tspan fill="#E2E8F0">;</tspan></text>
+          <text x="120" y="261" fill="#E2E8F0" opacity="0.7">}</text>
+        </g>
+        <!-- Blinking Cursor -->
+        <rect x="330" y="240" width="7" height="13" rx="1" fill="#22D3EE">
+          <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+
+      <!-- 3D Isometric Glowing Cube (Floating Top-Left) -->
+      <g class="floatMed" transform="translate(56, 20)" filter="url(#glowSoft)">
+        <polygon points="32,0 64,18 32,36 0,18" fill="url(#cubeTop)" stroke="#A5F3FC" stroke-width="0.9"/>
+        <polygon points="0,18 32,36 32,70 0,52" fill="url(#cubeLeft)" stroke="#60A5FA" stroke-width="0.8"/>
+        <polygon points="64,18 32,36 32,70 64,52" fill="url(#cubeRight)" stroke="#C4B5FD" stroke-width="0.8"/>
+        <!-- Inner Wireframe Core -->
+        <circle cx="32" cy="36" r="5" fill="#FFFFFF" opacity="0.85"/>
+      </g>
+
+      <!-- Small 3D Diamond Crystal (Bottom-Right) -->
+      <g class="floatChip2" transform="translate(422, 232)" filter="url(#glowSoft)">
+        <polygon points="22,0 44,24 22,48 0,24" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2" opacity="0.9"/>
+        <polygon points="22,6 38,24 22,24" fill="#38BDF8" opacity="0.7"/>
+        <polygon points="22,6 6,24 22,24" fill="#8B5CF6" opacity="0.6"/>
+        <polygon points="22,42 38,24 22,24" fill="#2563EB" opacity="0.75"/>
+        <polygon points="22,42 6,24 22,24" fill="#6D28D9" opacity="0.65"/>
+      </g>
+
+      <!-- Floating Tech Chips Orbiting IDE -->
+      <!-- Java -->
+      <g class="floatChip1" transform="translate(26, 178)">
+        <rect width="84" height="32" rx="16" fill="#0B132B" fill-opacity="0.92" stroke="#38BDF8" stroke-width="1.2"/>
+        <circle cx="17" cy="16" r="5" fill="#38BDF8"/>
+        <text x="30" y="20.5" class="mono" font-size="11.5" font-weight="700" fill="#E0F2FE">Java</text>
+      </g>
+
+      <!-- Spring Boot -->
+      <g class="floatChip2" transform="translate(370, 26)">
+        <rect width="118" height="32" rx="16" fill="#0B132B" fill-opacity="0.92" stroke="#4ADE80" stroke-width="1.2"/>
+        <circle cx="17" cy="16" r="5" fill="#4ADE80"/>
+        <text x="29" y="20.5" class="mono" font-size="11.5" font-weight="700" fill="#DCFCE7">Spring Boot</text>
+      </g>
+
+      <!-- React -->
+      <g class="floatChip3" transform="translate(396, 134)">
+        <rect width="90" height="32" rx="16" fill="#0B132B" fill-opacity="0.92" stroke="#22D3EE" stroke-width="1.2"/>
+        <circle cx="17" cy="16" r="5" fill="#22D3EE"/>
+        <text x="30" y="20.5" class="mono" font-size="11.5" font-weight="700" fill="#CFFAFE">React.js</text>
+      </g>
+
+      <!-- MySQL -->
+      <g class="floatChip4" transform="translate(88, 286)">
+        <rect width="92" height="32" rx="16" fill="#0B132B" fill-opacity="0.92" stroke="#818CF8" stroke-width="1.2"/>
+        <circle cx="17" cy="16" r="5" fill="#818CF8"/>
+        <text x="30" y="20.5" class="mono" font-size="11.5" font-weight="700" fill="#E0E7FF">MySQL</text>
+      </g>
+
+      <!-- Firebase -->
+      <g class="floatChip1" transform="translate(290, 294)">
+        <rect width="104" height="32" rx="16" fill="#0B132B" fill-opacity="0.92" stroke="#F59E0B" stroke-width="1.2"/>
+        <circle cx="17" cy="16" r="5" fill="#FBBF24"/>
+        <text x="30" y="20.5" class="mono" font-size="11.5" font-weight="700" fill="#FEF3C7">Firebase</text>
+      </g>
+    </g>
+
+    <!-- Bottom Neon Accent Strip -->
+    <rect x="0" y="436" width="1200" height="4" fill="url(#scanLine)" opacity="0.65"/>
+  </g>
+
+  <!-- Crisp Outer Glass Border -->
+  <rect x="0.75" y="0.75" width="1198.5" height="438.5" rx="21.25" fill="none" stroke="url(#borderGlow)" stroke-width="1.5"/>
+</svg>

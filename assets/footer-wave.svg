@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" fill="none">
+  <defs>
+    <linearGradient id="waveBack" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3A8A" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#6D28D9" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0E7490" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="waveMid" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0C4A6E" stop-opacity="0.78"/>
+      <stop offset="48%" stop-color="#312E81" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.88"/>
+    </linearGradient>
+    <linearGradient id="waveFront" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050A18"/>
+      <stop offset="50%" stop-color="#0B132B"/>
+      <stop offset="100%" stop-color="#110E2E"/>
+    </linearGradient>
+    <linearGradient id="crestGlow" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.2"/>
+    </linearGradient>
+    <clipPath id="fc">
+      <rect width="1200" height="150" rx="18"/>
+    </clipPath>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    </style>
+  </defs>
+  <g clip-path="url(#fc)">
+    <!-- Transparent upper background transitions smoothly on dark/light GitHub themes -->
+    <path fill="url(#waveBack)">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite"
+        values="M0,66 C200,20 400,108 600,58 C800,8 1000,98 1200,50 L1200,150 L0,150 Z;
+                M0,50 C200,96 400,18 600,72 C800,112 1000,26 1200,66 L1200,150 L0,150 Z;
+                M0,66 C200,20 400,108 600,58 C800,8 1000,98 1200,50 L1200,150 L0,150 Z"/>
+    </path>
+    <path fill="url(#waveMid)">
+      <animate attributeName="d" dur="7s" repeatCount="indefinite"
+        values="M0,78 C240,120 460,36 720,82 C940,120 1080,54 1200,78 L1200,150 L0,150 Z;
+                M0,88 C240,44 460,118 720,66 C940,32 1080,102 1200,88 L1200,150 L0,150 Z;
+                M0,78 C240,120 460,36 720,82 C940,120 1080,54 1200,78 L1200,150 L0,150 Z"/>
+    </path>
+    <path fill="url(#waveFront)" stroke="url(#crestGlow)" stroke-width="1.5">
+      <animate attributeName="d" dur="11s" repeatCount="indefinite"
+        values="M0,96 C260,64 520,122 820,88 C1000,68 1110,106 1200,92 L1200,150 L0,150 Z;
+                M0,86 C260,122 520,68 820,102 C1000,120 1110,76 1200,86 L1200,150 L0,150 Z;
+                M0,96 C260,64 520,122 820,88 C1000,68 1110,106 1200,92 L1200,150 L0,150 Z"/>
+    </path>
+
+    <text x="600" y="118" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#E2E8F0" letter-spacing="0.6">
+      Crafted with code &amp; curiosity by <tspan fill="#38BDF8">PRAVEENA B</tspan>
+    </text>
+    <text x="600" y="137" text-anchor="middle" class="mono" font-size="11" fill="#94A3B8" letter-spacing="1.2">
+      JAVA FULL STACK DEVELOPER · SALEM, TAMIL NADU, INDIA
+    </text>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="44" viewBox="0 0 160 44" fill="none">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="160" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A1526"/>
+      <stop offset="100%" stop-color="#291B0F"/>
+    </linearGradient>
+    <linearGradient id="b" x1="0" y1="0" x2="160" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#FBBF24" stop-opacity="0.65"/>
+    </linearGradient>
+    <style>.t { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; }</style>
+  </defs>
+  <rect x="0.75" y="0.75" width="158.5" height="42.5" rx="21.25" fill="url(#g)" stroke="url(#b)" stroke-width="1.5"/>
+  <g transform="translate(21, 10)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 12.5 L20.5 12.5" stroke="#FBBF24" stroke-width="2.3"/>
+    <path d="M14.5 5.2 L7.4 12.2 C5.8 13.8 5.8 16.4 7.4 18 L9.8 20.4 C11.4 22 14 22 15.6 20.4 L18.2 17.8" stroke="#F59E0B" stroke-width="2.3"/>
+    <path d="M10.8 8.8 L15.8 3.8" stroke="#F8FAFC" stroke-width="2.3"/>
+  </g>
+  <text x="58" y="27" class="t" font-size="14" font-weight="700" fill="#FEF3C7" letter-spacing="0.3">LeetCode</text>
+</svg>

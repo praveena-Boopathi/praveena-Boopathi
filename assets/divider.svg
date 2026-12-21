@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="28" viewBox="0 0 1200 28" fill="none">
+  <defs>
+    <linearGradient id="lineGrad" x1="0" y1="14" x2="1200" y2="14" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#38BDF8" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.95"/>
+      <stop offset="78%" stop-color="#22D3EE" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulseGrad" x1="0" y1="0" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-80%" width="160%" height="260%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="c">
+      <rect x="0" y="0" width="1200" height="28"/>
+    </clipPath>
+    <style>
+      .beam { animation: moveBeam 5.5s linear infinite; }
+      @keyframes moveBeam {
+        0% { transform: translateX(-180px); }
+        100% { transform: translateX(1260px); }
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#c)">
+    <line x1="20" y1="14" x2="1180" y2="14" stroke="url(#lineGrad)" stroke-width="1.5"/>
+    <rect class="beam" x="0" y="12.5" width="160" height="3" rx="1.5" fill="url(#pulseGrad)" filter="url(#glow)"/>
+    <g filter="url(#glow)">
+      <polygon points="600,5 609,14 600,23 591,14" fill="#0B1224" stroke="#38BDF8" stroke-width="1.6"/>
+      <polygon points="600,10 604,14 600,18 596,14" fill="#8B5CF6"/>
+    </g>
+    <circle cx="566" cy="14" r="2.2" fill="#22D3EE" opacity="0.75"/>
+    <circle cx="634" cy="14" r="2.2" fill="#A855F7" opacity="0.75"/>
+  </g>
+</svg>
