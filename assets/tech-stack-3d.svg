@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="252" viewBox="0 0 1200 252" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="252" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050B1B"/>
+      <stop offset="50%" stop-color="#0A1432"/>
+      <stop offset="100%" stop-color="#130D33"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="1200" y2="252" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.72"/>
+    </linearGradient>
+    <radialGradient id="deckGlow" cx="50%" cy="62%" r="45%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#7C3AED" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#050B1B" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b" opacity="0.6"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      .f1 { animation: fl 4.2s ease-in-out infinite; }
+      .f2 { animation: fl 4.8s ease-in-out infinite 0.5s; }
+      .f3 { animation: fl 4.5s ease-in-out infinite 1.0s; }
+      .f4 { animation: fl 5.1s ease-in-out infinite 0.3s; }
+      .f5 { animation: fl 4.4s ease-in-out infinite 0.8s; }
+      .f6 { animation: fl 5.0s ease-in-out infinite 1.3s; }
+      @keyframes fl {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-7px); }
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="252" rx="20" fill="url(#bg)"/>
+  <ellipse cx="600" cy="176" rx="540" ry="70" fill="url(#deckGlow)"/>
+
+  <!-- Subtle Isometric Perspective Grid Deck -->
+  <g stroke="#38BDF8" stroke-opacity="0.12" stroke-width="1">
+    <line x1="60" y1="210" x2="1140" y2="210"/>
+    <line x1="120" y1="186" x2="1080" y2="186"/>
+    <line x1="190" y1="164" x2="1010" y2="164"/>
+    <line x1="600" y1="90" x2="80" y2="238"/>
+    <line x1="600" y1="90" x2="320" y2="238"/>
+    <line x1="600" y1="90" x2="600" y2="238"/>
+    <line x1="600" y1="90" x2="880" y2="238"/>
+    <line x1="600" y1="90" x2="1120" y2="238"/>
+  </g>
+
+  <text x="600" y="34" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#7DD3FC" letter-spacing="2">FLOATING 3D TECHNOLOGY STACK · VERIFIED SKILLS</text>
+
+  <!-- 10 Floating 3D Extruded Isometric Tech Cubes (2 staggered depth rows) -->
+  <!-- Row 1 (Back row, slightly higher) -->
+  <!-- Java -->
+  <g class="f1" transform="translate(105, 86)">
+    <polygon points="0,-24 44,-6 0,12 -44,-6" fill="#38BDF8" stroke="#BAE6FD" stroke-width="0.9"/>
+    <polygon points="-44,-6 0,12 0,34 -44,16" fill="#0369A1"/>
+    <polygon points="0,12 44,-6 44,16 0,34" fill="#0C4A6E"/>
+    <text x="0" y="-2" text-anchor="middle" class="sans" font-size="12.5" font-weight="800" fill="#041226">Java</text>
+  </g>
+
+  <!-- Spring Boot -->
+  <g class="f2" transform="translate(272, 74)">
+    <polygon points="0,-24 58,-6 0,12 -58,-6" fill="#4ADE80" stroke="#DCFCE7" stroke-width="0.9"/>
+    <polygon points="-58,-6 0,12 0,34 -58,16" fill="#15803D"/>
+    <polygon points="0,12 58,-6 58,16 0,34" fill="#14532D"/>
+    <text x="0" y="-2" text-anchor="middle" class="sans" font-size="10.2" font-weight="800" fill="#052E16">Spring Boot</text>
+  </g>
+
+  <!-- React.js -->
+  <g class="f3" transform="translate(450, 86)" filter="url(#glow)">
+    <polygon points="0,-24 46,-6 0,12 -46,-6" fill="#22D3EE" stroke="#CFFAFE" stroke-width="0.9"/>
+    <polygon points="-46,-6 0,12 0,34 -46,16" fill="#0E7490"/>
+    <polygon points="0,12 46,-6 46,16 0,34" fill="#164E63"/>
+    <text x="0" y="-2" text-anchor="middle" class="sans" font-size="12" font-weight="800" fill="#083344">React.js</text>
+  </g>
+
+  <!-- JavaScript -->
+  <g class="f4" transform="translate(626, 72)">
+    <polygon points="0,-24 56,-6 0,12 -56,-6" fill="#FACC15" stroke="#FEF08A" stroke-width="0.9"/>
+    <polygon points="-56,-6 0,12 0,34 -56,16" fill="#CA8A04"/>
+    <polygon points="0,12 56,-6 56,16 0,34" fill="#854D0E"/>
+    <text x="0" y="-2" text-anchor="middle" class="sans" font-size="10.5" font-weight="800" fill="#1E1B08">JavaScript</text>
+  </g>
+
+  <!-- MySQL -->
+  <g class="f5" transform="translate(804, 86)">
+    <polygon points="0,-24 46,-6 0,12 -46,-6" fill="#60A5FA" stroke="#DBEAFE" stroke-width="0.9"/>
+    <polygon points="-46,-6 0,12 0,34 -46,16" fill="#1D4ED8"/>
+    <polygon points="0,12 46,-6 46,16 0,34" fill="#1E3A8A"/>
+    <text x="0" y="-2" text-anchor="middle" class="sans" font-size="12" font-weight="800" fill="#0B1938">MySQL</text>
+  </g>
+
+  <!-- Firebase -->
+  <g class="f6" transform="translate(975, 74)">
+    <polygon points="0,-24 46,-6 0,12 -46,-6" fill="#FB923C" stroke="#FFEDD5" stroke-width="0.9"/>
+    <polygon points="-46,-6 0,12 0,34 -46,16" fill="#C2410C"/>
+    <polygon points="0,12 46,-6 46,16 0,34" fill="#7C2D12"/>
+    <text x="0" y="-2" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#291205">Firebase</text>
+  </g>
+
+  <!-- Figma -->
+  <g class="f2" transform="translate(1108, 92)">
+    <polygon points="0,-24 42,-6 0,12 -42,-6" fill="#C084FC" stroke="#F3E8FF" stroke-width="0.9"/>
+    <polygon points="-42,-6 0,12 0,34 -42,16" fill="#7E22CE"/>
+    <polygon points="0,12 42,-6 42,16 0,34" fill="#4C1D95"/>
+    <text x="0" y="-2" text-anchor="middle" class="sans" font-size="12" font-weight="800" fill="#1E0836">Figma</text>
+  </g>
+
+  <!-- Row 2 (Front row, lower & crisp) -->
+  <!-- HTML5 -->
+  <g class="f3" transform="translate(188, 174)">
+    <polygon points="0,-22 42,-5 0,12 -42,-5" fill="#F97316" stroke="#FFEDD5" stroke-width="0.9"/>
+    <polygon points="-42,-5 0,12 0,31 -42,14" fill="#C2410C"/>
+    <polygon points="0,12 42,-5 42,14 0,31" fill="#7C2D12"/>
+    <text x="0" y="-1" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#2E1004">HTML5</text>
+  </g>
+
+  <!-- CSS3 -->
+  <g class="f5" transform="translate(358, 180)">
+    <polygon points="0,-22 42,-5 0,12 -42,-5" fill="#38BDF8" stroke="#E0F2FE" stroke-width="0.9"/>
+    <polygon points="-42,-5 0,12 0,31 -42,14" fill="#0284C7"/>
+    <polygon points="0,12 42,-5 42,14 0,31" fill="#075985"/>
+    <text x="0" y="-1" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#082F49">CSS3</text>
+  </g>
+
+  <!-- Bootstrap -->
+  <g class="f1" transform="translate(534, 174)">
+    <polygon points="0,-22 46,-5 0,12 -46,-5" fill="#A855F7" stroke="#F3E8FF" stroke-width="0.9"/>
+    <polygon points="-46,-5 0,12 0,31 -46,14" fill="#7E22CE"/>
+    <polygon points="0,12 46,-5 46,14 0,31" fill="#581C87"/>
+    <text x="0" y="-1" text-anchor="middle" class="sans" font-size="10.8" font-weight="800" fill="#2E1065">Bootstrap</text>
+  </g>
+
+  <!-- jQuery -->
+  <g class="f6" transform="translate(712, 180)">
+    <polygon points="0,-22 42,-5 0,12 -42,-5" fill="#2DD4BF" stroke="#CCFBF1" stroke-width="0.9"/>
+    <polygon points="-42,-5 0,12 0,31 -42,14" fill="#0F766E"/>
+    <polygon points="0,12 42,-5 42,14 0,31" fill="#134E4A"/>
+    <text x="0" y="-1" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#042F2E">jQuery</text>
+  </g>
+
+  <!-- Git / GitHub -->
+  <g class="f4" transform="translate(888, 174)">
+    <polygon points="0,-22 58,-5 0,12 -58,-5" fill="#818CF8" stroke="#E0E7FF" stroke-width="0.9"/>
+    <polygon points="-58,-5 0,12 0,31 -58,14" fill="#4338CA"/>
+    <polygon points="0,12 58,-5 58,14 0,31" fill="#312E81"/>
+    <text x="0" y="-1" text-anchor="middle" class="sans" font-size="9.8" font-weight="800" fill="#1E1B4B">Git &amp; GitHub</text>
+  </g>
+
+  <!-- XAMPP -->
+  <g class="f2" transform="translate(1050, 180)">
+    <polygon points="0,-22 42,-5 0,12 -42,-5" fill="#FB7185" stroke="#FFE4E6" stroke-width="0.9"/>
+    <polygon points="-42,-5 0,12 0,31 -42,14" fill="#BE123C"/>
+    <polygon points="0,12 42,-5 42,14 0,31" fill="#881337"/>
+    <text x="0" y="-1" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#4C0519">XAMPP</text>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="250.5" rx="19.25" fill="none" stroke="url(#border)" stroke-width="1.5"/>
+</svg>

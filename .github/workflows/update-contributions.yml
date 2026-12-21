@@ -1,0 +1,51 @@
+name: Update 3D Voxel Contribution Calendar
+
+on:
+  schedule:
+    # Refresh daily at 00:15 UTC from actual GitHub GraphQL API data
+    - cron: "15 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/scripts/generate-contribution-graph.mjs"
+      - ".github/workflows/update-contributions.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-contribution-graph
+  cancel-in-progress: true
+
+jobs:
+  update-voxel-calendar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Generate 3D voxel contribution calendar from GitHub GraphQL API
+        env:
+          GITHUB_USERNAME: praveena-Boopathi
+          GITHUB_TOKEN: ${{ secrets.GH_TOKEN || github.token }}
+          OUTPUT_PATH: assets/contribution-graph.svg
+        run: node .github/scripts/generate-contribution-graph.mjs
+
+      - name: Commit and push updated 3D voxel calendar
+        run: |
+          if git diff --quiet assets/contribution-graph.svg; then
+            echo "No changes to assets/contribution-graph.svg."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/contribution-graph.svg
+          git commit -m "chore: refresh 3D voxel GitHub contribution calendar"
+          git push

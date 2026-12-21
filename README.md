@@ -42,6 +42,23 @@
 
 </div>
 
+<!-- ═══════════════ CENTERPIECE: 3D VOXEL CONTRIBUTION CALENDAR ═══════════════ -->
+## <img src="https://img.shields.io/badge/3D-06B6D4?style=flat-square" alt="3D" /> 3D Voxel Contribution Calendar
+
+<p align="center">
+  <a href="./assets/contribution-graph.svg">
+    <img src="./assets/contribution-graph.svg" alt="PRAVEENA B — Real 3D Voxel GitHub Contribution Calendar (Auto-updated daily via GitHub GraphQL API)" width="100%" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>Each extruded 3D voxel pillar represents one real day of GitHub history for <code>praveena-Boopathi</code> · Zero contributions = empty flat cell · Auto-refreshed daily via <a href="./.github/workflows/update-contributions.yml">GitHub Actions &amp; GraphQL API</a>.</sub>
+</p>
+
+<br />
+
+<img src="./assets/divider.svg" alt="section divider" width="100%" />
+
 <!-- ════════════════════════════ ABOUT ME ════════════════════════════ -->
 ## <img src="https://img.shields.io/badge/01-0EA5E9?style=flat-square" alt="01" /> About Me
 
@@ -75,6 +92,12 @@
 
 <!-- ════════════════════════ TECHNICAL SKILLS ════════════════════════ -->
 ## <img src="https://img.shields.io/badge/02-6366F1?style=flat-square" alt="02" /> Technical Skills
+
+<p align="center">
+  <img src="./assets/tech-stack-3d.svg" alt="Floating 3D Technology Stack — Java, Spring Boot, React.js, JavaScript, MySQL, Firebase, Figma, HTML5, CSS3, Bootstrap, jQuery, Git & GitHub, XAMPP" width="100%" />
+</p>
+
+<br />
 
 <table width="100%">
   <tr>
@@ -229,37 +252,7 @@
 </table>
 
 <p align="center">
-  <sub>💡 Also exploring Java fundamentals through practice in <a href="https://github.com/praveena-Boopathi/500_cods_of_Java"><strong>500_cods_of_Java</strong></a> · <a href="https://github.com/praveena-Boopathi?tab=repositories">Browse all repositories →</a></sub>
-</p>
-
-<br />
-
-<img src="./assets/divider.svg" alt="section divider" width="100%" />
-
-<!-- ═══════════════════════ GITHUB ANALYTICS ═══════════════════════ -->
-## <img src="https://img.shields.io/badge/04-0EA5E9?style=flat-square" alt="04" /> GitHub Analytics
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=praveena-Boopathi&theme=tokyonight" alt="Praveena B GitHub Profile Summary & Contribution Activity" width="100%" />
-</p>
-
-<p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=praveena-Boopathi&show_icons=true&hide_border=true&bg_color=0B1224&title_color=38BDF8&icon_color=8B5CF6&text_color=E2E8F0&border_radius=12" alt="Praveena B GitHub Stats" />
-  &nbsp;
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=praveena-Boopathi&layout=compact&hide_border=true&bg_color=0B1224&title_color=38BDF8&text_color=E2E8F0&border_radius=12" alt="Praveena B Most Used Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=praveena-Boopathi&hide_border=true&background=0B1224&ring=38BDF8&fire=8B5CF6&currStreakLabel=38BDF8&sideLabels=CBD5E1&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8&border_radius=12" alt="Praveena B GitHub Streak Stats" />
-</p>
-
-<h4 align="center">📅 Contribution Graph</h4>
-<p align="center">
-  <img src="https://ghchart.rshah.org/38BDF8/praveena-Boopathi" alt="Praveena B GitHub Contribution Calendar" width="95%" />
-</p>
-
-<p align="center">
-  <sub>If any live stats card temporarily fails to load, <a href="https://github.com/praveena-Boopathi">view real-time activity directly on GitHub</a>.</sub>
+  <sub>💡 Also practicing Core Java fundamentals in <a href="https://github.com/praveena-Boopathi/500_cods_of_Java"><strong>500_cods_of_Java</strong></a> · <a href="https://github.com/praveena-Boopathi?tab=repositories">Browse all repositories →</a></sub>
 </p>
 
 <br />
@@ -267,7 +260,7 @@
 <img src="./assets/divider.svg" alt="section divider" width="100%" />
 
 <!-- ═══════════════════════════ LEETCODE ═══════════════════════════ -->
-## <img src="https://img.shields.io/badge/05-F59E0B?style=flat-square" alt="05" /> LeetCode &amp; Problem Solving
+## <img src="https://img.shields.io/badge/04-F59E0B?style=flat-square" alt="04" /> LeetCode &amp; Problem Solving
 
 <p align="center">
   <a href="https://leetcode.com/progress/">
@@ -280,7 +273,7 @@
 <img src="./assets/divider.svg" alt="section divider" width="100%" />
 
 <!-- ══════════════════ EDUCATION & CERTIFICATIONS ══════════════════ -->
-## <img src="https://img.shields.io/badge/06-7C3AED?style=flat-square" alt="06" /> Education &amp; Certifications
+## <img src="https://img.shields.io/badge/05-7C3AED?style=flat-square" alt="05" /> Education &amp; Certifications
 
 <table width="100%">
   <tr>
@@ -322,7 +315,7 @@
 <img src="./assets/divider.svg" alt="section divider" width="100%" />
 
 <!-- ═══════════════════════ CONTACT SECTION ═══════════════════════ -->
-## <img src="https://img.shields.io/badge/07-22D3EE?style=flat-square" alt="07" /> Connect With Me
+## <img src="https://img.shields.io/badge/06-22D3EE?style=flat-square" alt="06" /> Connect With Me
 
 <div align="center">
   <p>
